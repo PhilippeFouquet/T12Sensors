@@ -1,0 +1,14 @@
+{
+    "name": "T12Sensors",
+    "description": "MVC sensor framework and drivers for T12Iot and T12M5UI",
+    "frameworks": "arduino",
+    "platforms": "espressif32",
+    "dependencies": {
+        "m5stack/M5Unified": "^0.3",
+        "T12Iot": "https://github.com/PhilippeFouquet/T12Iot.git",
+        "T12M5UI": "https://github.com/PhilippeFouquet/T12M5UI.git"
+    },
+    "build": {
+        "extraScript": "version.py"
+    }
+}
